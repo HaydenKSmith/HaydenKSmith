@@ -2,6 +2,8 @@
 
 I build Excel, VBA and Python automation: spreadsheet reports, data pipelines, email and Outlook workflows, PDF extraction and Power BI dashboards. Each project below includes sample data, tests and step-by-step instructions.
 
+**See all the projects with before-and-after screenshots at [haydenksmith.github.io](https://haydenksmith.github.io).**
+
 ## Projects
 
 | Task type | Project | What it does |
